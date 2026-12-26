@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MOONSHINE">
+  <defs>
+    <linearGradient id="moonshine-grad" x1="0.12" y1="0.06" x2="0.88" y2="0.94">
+      <stop offset="0" stop-color="#ff8345"/>
+      <stop offset="0.46" stop-color="#e8357d"/>
+      <stop offset="1" stop-color="#6622a8"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#moonshine-grad)"/>
+  <g fill="#ffffff">
+    <!-- Geometric M with angled bottom-right cutout for the star -->
+    <path d="M56 196V60H85L128 128L171 60H200V152L164 188V118L128 173L92 118V196Z"/>
+    <!-- 4-pointed star in bottom-right corner -->
+    <path d="M198 160C200.5 178 206 183.5 224 186C206 188.5 200.5 194 198 212C195.5 194 190 188.5 172 186C190 183.5 195.5 178 198 160Z"/>
+  </g>
+</svg>
